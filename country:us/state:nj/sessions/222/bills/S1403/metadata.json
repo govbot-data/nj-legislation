@@ -127,21 +127,6 @@
       ],
       "date": "",
       "classification": ""
-    },
-    {
-      "note": "Introduced Version SCM 6/8/26 TR",
-      "links": [
-        {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/S1500/1403_I2.HTM",
-          "media_type": "text/html"
-        },
-        {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/S1500/1403_I2.PDF",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
     }
   ],
   "documents": [
@@ -150,6 +135,17 @@
       "links": [
         {
           "url": "https://pub.njleg.state.nj.us/Bills/2026/S1500/1403_S1.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Technical Report SCM 6/8/26 TR",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S1500/1403_T1.HTM",
           "media_type": ""
         }
       ],

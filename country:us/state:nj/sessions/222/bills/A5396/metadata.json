@@ -1,7 +1,7 @@
 {
   "legislative_session": "222",
   "identifier": "A5396",
-  "title": "Requires data centers to submit water supply emergency contingency plan to DEP.",
+  "title": "Requires data centers to submit water supply emergency contingency plan to DEP and municipalities.",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
