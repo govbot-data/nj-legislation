@@ -64,6 +64,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Schepisi, Holly T.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Space, Parker",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Space, Parker\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

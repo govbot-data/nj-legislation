@@ -40,6 +40,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Stewart, Kenyatta\"}",
       "organization_id": null
+    },
+    {
+      "name": "Tucker, Cleopatra G.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tucker, Cleopatra G.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

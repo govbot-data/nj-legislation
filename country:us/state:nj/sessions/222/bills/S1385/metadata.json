@@ -113,6 +113,22 @@
       "primary": false,
       "person_id": "~{\"name\": \"McKeon, John F.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Wimberly, Benjie E.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Wimberly, Benjie E.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Burzichelli, John J.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Burzichelli, John J.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

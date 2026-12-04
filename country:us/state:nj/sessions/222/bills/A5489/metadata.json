@@ -168,6 +168,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Simonsen, Erik K.\"}",
       "organization_id": null
+    },
+    {
+      "name": "McGuckin, Gregory P.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"McGuckin, Gregory P.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

@@ -199,6 +199,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Freiman, Roy\"}",
       "organization_id": null
+    },
+    {
+      "name": "Karabinchak, Robert J.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Karabinchak, Robert J.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

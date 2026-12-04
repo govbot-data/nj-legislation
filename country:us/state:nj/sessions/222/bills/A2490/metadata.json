@@ -41,6 +41,14 @@
       "organization_id": null
     },
     {
+      "name": "Simmons, Heather",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Simmons, Heather\"}",
+      "organization_id": null
+    },
+    {
       "name": "Carter, Linda S.",
       "classification": "cosponsor",
       "entity_type": "person",

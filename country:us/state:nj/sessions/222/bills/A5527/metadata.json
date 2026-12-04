@@ -75,6 +75,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Sauickie, Alex\"}",
       "organization_id": null
+    },
+    {
+      "name": "Inganamort, Michael",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Inganamort, Michael\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

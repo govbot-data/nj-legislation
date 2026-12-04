@@ -69,6 +69,14 @@
       "organization_id": null
     },
     {
+      "name": "Quijano, Annette",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Quijano, Annette\"}",
+      "organization_id": null
+    },
+    {
       "name": "Haider, Shama A.",
       "classification": "cosponsor",
       "entity_type": "person",

@@ -40,6 +40,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Speight, Shanique\"}",
       "organization_id": null
+    },
+    {
+      "name": "Pintor Marin, Eliana",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Pintor Marin, Eliana\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

@@ -29,6 +29,18 @@
       "_processing": {
         "log_file_created": "2026-10-16T08:53:24Z"
       }
+    },
+    {
+      "description": "Reported out of Senate Committee with Amendments, 2nd Reading",
+      "date": "2026-12-03T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-04T05:05:09Z"
+      }
     }
   ],
   "sponsorships": [
@@ -71,6 +83,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Mukherji, Raj\"}",
       "organization_id": null
+    },
+    {
+      "name": "Schepisi, Holly T.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Schepisi, Holly T.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
@@ -105,6 +125,10 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4820",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -118,6 +142,6 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-11-28T13:07:12.966094Z",
-    "logs_latest_update": "2026-10-16T08:53:24Z"
+    "logs_latest_update": "2026-12-04T05:05:09Z"
   }
 }

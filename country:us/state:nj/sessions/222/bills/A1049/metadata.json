@@ -50,6 +50,14 @@
       "organization_id": null
     },
     {
+      "name": "Danielsen, Joe",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Danielsen, Joe\"}",
+      "organization_id": null
+    },
+    {
       "name": "Barlas, Al",
       "classification": "cosponsor",
       "entity_type": "person",

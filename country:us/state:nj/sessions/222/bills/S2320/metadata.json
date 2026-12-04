@@ -65,6 +65,14 @@
       "organization_id": null
     },
     {
+      "name": "Corrado, Kristin M.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Corrado, Kristin M.\"}",
+      "organization_id": null
+    },
+    {
       "name": "McKnight, Angela V.",
       "classification": "cosponsor",
       "entity_type": "person",

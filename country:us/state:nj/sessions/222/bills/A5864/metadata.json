@@ -25,6 +25,22 @@
       "primary": true,
       "person_id": "~{\"name\": \"Tully, Chris\"}",
       "organization_id": null
+    },
+    {
+      "name": "Park, Ellen J.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Park, Ellen J.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Macurdy, Andrew",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Macurdy, Andrew\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

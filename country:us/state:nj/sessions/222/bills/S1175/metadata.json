@@ -57,6 +57,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Lagana, Joseph A.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Beach, James",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Beach, James\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

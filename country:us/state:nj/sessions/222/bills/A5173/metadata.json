@@ -56,6 +56,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Onyema, Chigozie U.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Walker, Jerry",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Walker, Jerry\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

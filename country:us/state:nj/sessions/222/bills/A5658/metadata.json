@@ -159,6 +159,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Drulis, Mitchelle\"}",
       "organization_id": null
+    },
+    {
+      "name": "Quijano, Annette",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Quijano, Annette\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
