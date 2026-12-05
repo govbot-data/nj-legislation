@@ -57,6 +57,14 @@
       "organization_id": null
     },
     {
+      "name": "Rodriguez, Gabriel",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rodriguez, Gabriel\"}",
+      "organization_id": null
+    },
+    {
       "name": "Hutchison, Dan",
       "classification": "cosponsor",
       "entity_type": "person",

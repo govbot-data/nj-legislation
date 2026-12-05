@@ -139,6 +139,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reprint AHE 12/3/26 1R",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S1500/1403_R1.HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S1500/1403_R1.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -147,6 +162,17 @@
       "links": [
         {
           "url": "https://pub.njleg.state.nj.us/Bills/2026/S1500/1403_S1.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Statement AHE 12/3/26",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S1500/1403_S2.HTM",
           "media_type": ""
         }
       ],

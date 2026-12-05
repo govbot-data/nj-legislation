@@ -79,6 +79,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"McGuckin, Gregory P.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Clifton, Robert D.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Clifton, Robert D.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

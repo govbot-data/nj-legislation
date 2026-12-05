@@ -115,6 +115,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"McCoy, Tennille R.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Calabrese, Clinton",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Calabrese, Clinton\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
