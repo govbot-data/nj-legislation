@@ -30,6 +30,18 @@
       "_processing": {
         "log_file_created": "2026-10-23T09:15:06Z"
       }
+    },
+    {
+      "description": "Reported and Referred to Assembly Science, Innovation and Technology Committee",
+      "date": "2026-12-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T15:54:23Z"
+      }
     }
   ],
   "sponsorships": [
@@ -82,6 +94,10 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5711",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -95,6 +111,6 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-11-28T13:08:51.858564Z",
-    "logs_latest_update": "2026-10-23T09:15:06Z"
+    "logs_latest_update": "2026-12-08T15:54:23Z"
   }
 }

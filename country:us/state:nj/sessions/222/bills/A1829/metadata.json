@@ -29,6 +29,16 @@
       "_processing": {
         "log_file_created": "2026-07-21T18:55:43Z"
       }
+    },
+    {
+      "description": "Not reported out of Assembly Committee with amendment Assembly Labor Committee",
+      "date": "2026-12-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T15:54:21Z"
+      }
     }
   ],
   "sponsorships": [
@@ -54,6 +64,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Brennan, Katie\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Onyema, Chigozie U.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Onyema, Chigozie U.\"}",
       "organization_id": null
     }
   ],
@@ -89,6 +107,10 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A1829",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -101,7 +123,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:43Z",
+    "logs_latest_update": "2026-12-08T15:54:21Z",
     "text_extraction_latest_update": "2026-08-08T05:25:06.692879Z"
   }
 }

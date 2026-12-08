@@ -29,6 +29,18 @@
       "_processing": {
         "log_file_created": "2026-10-16T08:53:24Z"
       }
+    },
+    {
+      "description": "Reported out of Senate Committee with Amendments, 2nd Reading",
+      "date": "2026-12-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T15:54:22Z"
+      }
     }
   ],
   "sponsorships": [
@@ -81,6 +93,10 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4821",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -94,6 +110,6 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-11-28T12:58:53.535078Z",
-    "logs_latest_update": "2026-10-16T08:53:24Z"
+    "logs_latest_update": "2026-12-08T15:54:22Z"
   }
 }

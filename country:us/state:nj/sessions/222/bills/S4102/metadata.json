@@ -67,6 +67,18 @@
       "_processing": {
         "log_file_created": "2026-11-27T20:13:34Z"
       }
+    },
+    {
+      "description": "Reported out of Assembly Committee with Amendments and Referred to Assembly Children, Families and Food Security Committee",
+      "date": "2026-12-07T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-08T15:54:20Z"
+      }
     }
   ],
   "sponsorships": [
@@ -167,6 +179,10 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S4102",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -179,7 +195,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-27T20:13:34Z",
+    "logs_latest_update": "2026-12-08T15:54:20Z",
     "text_extraction_latest_update": "2026-11-28T12:56:20.002608Z"
   }
 }

@@ -63,6 +63,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Zwicker, Andrew\"}",
       "organization_id": null
+    },
+    {
+      "name": "Beach, James",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Beach, James\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
@@ -82,21 +90,6 @@
         },
         {
           "url": "https://pub.njleg.state.nj.us/Bills/2026/S4500/4127_I1.PDF",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "Reprint SHI 10/5/26 1R",
-      "links": [
-        {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/S4500/4127_R1.HTM",
-          "media_type": "text/html"
-        },
-        {
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/S4500/4127_R1.PDF",
           "media_type": "application/pdf"
         }
       ],

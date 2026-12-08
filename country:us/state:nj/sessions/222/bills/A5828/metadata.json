@@ -18,7 +18,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced in the Assembly, Referred to Assembly Financial Institutions and Insurance Committee",
+      "description": "Introduced in the Assembly, Referred to Assembly State and Local Government Committee",
       "date": "2026-12-03T05:00:00+00:00",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -85,7 +85,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T13:04:21Z",
+    "logs_latest_update": "2026-12-08T15:54:20Z",
     "text_extraction_latest_update": "2026-12-05T13:06:58.959472Z"
   }
 }

@@ -41,6 +41,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Stanley, Sterley S.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Karabinchak, Robert J.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Karabinchak, Robert J.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
