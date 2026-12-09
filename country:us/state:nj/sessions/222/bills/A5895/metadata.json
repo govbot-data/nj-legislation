@@ -64,6 +64,22 @@
       "primary": false,
       "person_id": "~{\"name\": \"Venezia, Michael\"}",
       "organization_id": null
+    },
+    {
+      "name": "McCoy, Tennille R.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"McCoy, Tennille R.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Abdelaziz, Al",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Abdelaziz, Al\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

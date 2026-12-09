@@ -51,6 +51,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Greenwald, Louis D.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Spearman, William W.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Spearman, William W.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],

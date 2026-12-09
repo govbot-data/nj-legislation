@@ -145,6 +145,21 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Reprint AED 12/7/26 1R",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S4500/4102_R1.HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S4500/4102_R1.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
   "documents": [
@@ -153,6 +168,17 @@
       "links": [
         {
           "url": "https://pub.njleg.state.nj.us/Bills/2026/S4500/4102_S1.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Statement AED 12/7/26",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S4500/4102_S2.HTM",
           "media_type": ""
         }
       ],

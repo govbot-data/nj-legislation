@@ -59,6 +59,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Venezia, Michael\"}",
       "organization_id": null
+    },
+    {
+      "name": "Spearman, William W.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Spearman, William W.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

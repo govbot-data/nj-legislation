@@ -1,7 +1,7 @@
 {
   "legislative_session": "222",
   "identifier": "S5006",
-  "title": "Requires four-year institutions of higher education to provide training on affirmative consent and certain federal Title IX requirements to first-year and transfer students.",
+  "title": "Requires institutions of higher education to adopt policies concerning sexual assault and certain other violence; requires four-year institutions of higher education to provide certain training to first-year and transfer students.*",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -109,9 +109,36 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Senate Committee Substitute SHI 12/7/26 SCS S2223",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S5500/5006_U1.HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S5500/5006_U1.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Statement SHI 12/7/26 SCS S2223",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S5500/5006_S1.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {

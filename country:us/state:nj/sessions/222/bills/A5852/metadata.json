@@ -51,6 +51,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Coughlin, Craig J.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Bhalla, Ravi S.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bhalla, Ravi S.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [],
@@ -71,7 +79,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Statement AEN 12/7/26",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A6000/5852_S1.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
