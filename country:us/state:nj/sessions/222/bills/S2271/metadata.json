@@ -1,7 +1,7 @@
 {
   "legislative_session": "222",
   "identifier": "S2271",
-  "title": "\"CJ's Law\"; Criminalizes manufacture and distribution of substances containing kratom under certain circumstances.",
+  "title": "Prohibits manufacture and distribution of substances containing kratom under certain circumstances.*",
   "from_organization": "~{\"classification\": \"upper\"}",
   "classification": [
     "bill"
@@ -52,6 +52,18 @@
       "_processing": {
         "log_file_created": "2026-12-10T20:07:49Z"
       }
+    },
+    {
+      "description": "Referred to Senate Budget and Appropriations Committee",
+      "date": "2026-12-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T21:23:26Z"
+      }
     }
   ],
   "sponsorships": [
@@ -64,10 +76,18 @@
       "organization_id": null
     },
     {
-      "name": "Moriarty, Paul D.",
+      "name": "Singer, Robert W.",
       "classification": "primary",
       "entity_type": "person",
       "primary": true,
+      "person_id": "~{\"name\": \"Singer, Robert W.\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Moriarty, Paul D.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
       "person_id": "~{\"name\": \"Moriarty, Paul D.\"}",
       "organization_id": null
     },
@@ -110,6 +130,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"McKnight, Angela V.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Corrado, Kristin M.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Corrado, Kristin M.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
@@ -134,11 +162,42 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Senate Committee Substitute SLP 12/10/26 SCS S829",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S2500/2271_U1.HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S2500/2271_U1.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Statement SLP 12/10/26 SCS S829",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S2500/2271_S1.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/S2271",
+      "note": ""
+    },
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/S2271",
       "note": ""
@@ -164,7 +223,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-10T20:07:49Z",
+    "logs_latest_update": "2026-12-11T21:23:26Z",
     "text_extraction_latest_update": "2026-12-10T20:08:55.388275Z"
   }
 }

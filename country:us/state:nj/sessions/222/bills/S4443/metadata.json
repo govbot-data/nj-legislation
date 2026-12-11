@@ -72,6 +72,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Lagana, Joseph A.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Bramnick, Jon M.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bramnick, Jon M.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

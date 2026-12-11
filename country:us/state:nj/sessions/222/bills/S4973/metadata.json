@@ -95,6 +95,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Burgess, Renee C.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Testa, Michael L.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Testa, Michael L.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

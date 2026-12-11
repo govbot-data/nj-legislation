@@ -7,7 +7,6 @@
     "bill"
   ],
   "subject": [
-    "CRIMES",
     "HEALTH"
   ],
   "abstracts": [],
@@ -42,7 +41,13 @@
       "organization_id": null
     }
   ],
-  "related_bills": [],
+  "related_bills": [
+    {
+      "identifier": "S 5089",
+      "legislative_session": "222",
+      "relation_type": "companion"
+    }
+  ],
   "versions": [
     {
       "note": "Introduced Version",

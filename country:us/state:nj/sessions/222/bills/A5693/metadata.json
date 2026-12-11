@@ -51,6 +51,14 @@
       "primary": true,
       "person_id": "~{\"name\": \"Drulis, Mitchelle\"}",
       "organization_id": null
+    },
+    {
+      "name": "Bagolie, Rosaura",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bagolie, Rosaura\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

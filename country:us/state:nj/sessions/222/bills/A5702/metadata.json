@@ -29,6 +29,16 @@
       "_processing": {
         "log_file_created": "2026-10-20T09:19:45Z"
       }
+    },
+    {
+      "description": "Combined with A5535 (ACS)",
+      "date": "2026-12-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T21:23:25Z"
+      }
     }
   ],
   "sponsorships": [
@@ -54,6 +64,14 @@
       "entity_type": "person",
       "primary": true,
       "person_id": "~{\"name\": \"Morales, Carmen Theresa\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bhalla, Ravi S.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Bhalla, Ravi S.\"}",
       "organization_id": null
     }
   ],
@@ -83,6 +101,10 @@
       "note": ""
     },
     {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A5702",
+      "note": ""
+    },
+    {
       "url": "https://pub.njleg.state.nj.us/leg-databases/",
       "note": ""
     }
@@ -96,6 +118,6 @@
   },
   "_processing": {
     "text_extraction_latest_update": "2026-11-28T13:07:34.343998Z",
-    "logs_latest_update": "2026-10-20T09:19:45Z"
+    "logs_latest_update": "2026-12-11T21:23:25Z"
   }
 }

@@ -1,7 +1,7 @@
 {
   "legislative_session": "222",
   "identifier": "A2244",
-  "title": "Bans carcinogens, reproductive toxicants, flame resistant chemicals, and volatile organic compounds from certain hair products.",
+  "title": "Establishes certain testing, certification, and labeling requirements for manufactures and sellers of final hair products; establishes limits on amount of certain intentionally added chemicals.*",
   "from_organization": "~{\"classification\": \"lower\"}",
   "classification": [
     "bill"
@@ -28,6 +28,16 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-07-21T18:55:41Z"
+      }
+    },
+    {
+      "description": "Reported from Assembly Committee as a Substitute, 2nd Reading",
+      "date": "2026-12-10T05:00:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-11T21:23:22Z"
       }
     }
   ],
@@ -63,6 +73,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"McCoy, Tennille R.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Sampson, William B.",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sampson, William B.\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [
@@ -87,11 +105,42 @@
       ],
       "date": "",
       "classification": ""
+    },
+    {
+      "note": "Assembly Committee Substitute ACO 12/10/26 ACS",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A2500/2244_U1.HTM",
+          "media_type": "text/html"
+        },
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A2500/2244_U1.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Statement ACO 12/10/26 ACS",
+      "links": [
+        {
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/A2500/2244_S1.HTM",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
+    {
+      "url": "https://www.njleg.state.nj.us/bill-search/2026/A2244",
+      "note": ""
+    },
     {
       "url": "https://www.njleg.state.nj.us/bill-search/2026/A2244",
       "note": ""
@@ -109,7 +158,7 @@
     "division_id": "ocd-division/country:us/state:nj"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T18:55:41Z",
+    "logs_latest_update": "2026-12-11T21:23:22Z",
     "text_extraction_latest_update": "2026-07-21T23:22:44.260367Z"
   }
 }

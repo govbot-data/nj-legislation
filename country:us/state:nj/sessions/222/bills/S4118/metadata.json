@@ -73,6 +73,14 @@
       "primary": false,
       "person_id": "~{\"name\": \"Steinhardt, Douglas J.\"}",
       "organization_id": null
+    },
+    {
+      "name": "Pennacchio, Joseph",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Pennacchio, Joseph\"}",
+      "organization_id": null
     }
   ],
   "related_bills": [

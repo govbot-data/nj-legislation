@@ -73,6 +73,14 @@
       "organization_id": null
     },
     {
+      "name": "Quijano, Annette",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Quijano, Annette\"}",
+      "organization_id": null
+    },
+    {
       "name": "Azzariti Jr., John V.",
       "classification": "cosponsor",
       "entity_type": "person",
