@@ -1,0 +1,10 @@
+Title: S5080
+Official Title: 
+Source: versions - Introduced Version
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+S5080 SENATE, No. 5080 STATE OF NEW JERSEY 222nd LEGISLATURE INTRODUCED DECEMBER 10, 2026 Sponsored by: Senator  ANDREW ZWICKER District 16 (Hunterdon, Mercer, Middlesex and Somerset) SYNOPSIS Makes FY2027 supplemental appropriation of $5 million to DHS to support Code Blue severe cold weather response. CURRENT VERSION OF TEXT As introduced. A Supplement to the annual appropriations act for the fiscal year ending June 30, 2027, P.L.2026, c.27. Be It Enacted by the Senate and the General Assembly of the State of New Jersey: 1.  In addition to the amounts appropriated under P.L.2026, c.27, the annual appropriations act for the fiscal year ending June 30, 2027, there is appropriated from the Property Tax Relief Fund the following amount for the purpose specified: 54 DEPARTMENT OF HUMAN SERVICES 50 Economic Planning, Development, and Security 53 Economic Assistance and Security 7550 Division of Family Development STATE AID 15-7550  Income Maintenance Management ..................... $5,000,000 Total State Aid appropriation, Division of Family Development .................... $5,000,000 State Aid: 15    Code Blue (PTRF)................................. ($5,000,000) 2.  This act shall take effect immediately. STATEMENT This bill makes a Fiscal Year (FY) 2027 supplemental appropriation of $5 million from the Property Tax Relief Fund to the Division of Family Development in the Department of Human Services for Code Blue (PTRF), bringing the total FY2027 appropriation for this purpose to $7.5 million. Code Blue Alerts are issued when temperatures will reach 32 degrees Fahrenheit or lower, or when the National Weather Service wind chill temperature will be zero degrees Fahrenheit or less for a period of two hours or more.  When a Code Blue is declared, participating localities open warming centers for unsheltered individuals.

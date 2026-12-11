@@ -1,0 +1,10 @@
+Title: A1732 1R
+Official Title: 
+Source: versions - Reprint ACW 12/10/26 1R
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+A1732 1R [First Reprint] ASSEMBLY, No. 1732 STATE OF NEW JERSEY 222nd LEGISLATURE PRE-FILED FOR INTRODUCTION IN THE 2026 SESSION Sponsored by: Assemblywoman VERLINA REYNOLDS-JACKSON District 15 (Hunterdon and Mercer) Assemblywoman LINDA S. CARTER District 22 (Somerset and Union) Assemblywoman  TENNILLE R. MCCOY District 14 (Mercer and Middlesex) Co-Sponsored by: Assemblymen Venezia, Onyema, Assemblywomen Morales and Speight SYNOPSIS Appropriates $5 million annually to Freedom Schools in New Jersey using funds collected under Social Equity Excise Fee. CURRENT VERSION OF TEXT As reported by the Assembly Community Development and Women's Affairs Committee on December 10, 2026, with amendments. An Act concerning Freedom Schools, and supplementing Title 24 of the Revised Statutes. Be It Enacted by the Senate and General Assembly of the State of New Jersey: 1. Notwithstanding the provisions of section 41 of P.L.2021, c.16 1[(C.24:16I-50)] (C.24:6I-50)1 or any other law or regulation to the contrary, 1the State shall appropriate $5,000,000 annually from the1 revenues collected from the Social Equity Excise Fee pursuant to subsection d. of section 41 of P.L.2021, c.16 (C.24:6I-50) 1[shall be appropriated as follows: $3,000,000 each fiscal year]1 to the Department of State to support funding for Freedom Schools in New Jersey1[, subject to the approval of the Director of the Division of Budget and Accounting]1. 2.  This act shall take effect immediately.
